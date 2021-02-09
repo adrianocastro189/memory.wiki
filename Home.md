@@ -1,3 +1,1 @@
-Welcome to the memory wiki!
-
-[Opening-a-release-branch](Release)
+Welcome to the **Memory** wiki!
