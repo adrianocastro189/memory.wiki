@@ -11,6 +11,13 @@ These are the steps to start a new release branch once a group of stories are re
     * `Memory.lua`
       * `MemoryCore.ADDON_VERSION`
     * `README.md`
-      * Create a new version line with `### yyyy.mm.dd - version x.x.x`, replacing `x.x.x` with the version number
+      * Create a new version line with `### yyyy.mm.dd - version x.y.z`, replacing `x.y.z` with the version number
 1. Commit those changes
-1. Open a new release PR (_TODO: Add the release PR details_)
+1. Open a new release PR with the title `Release x.y.z`
+```
+This is the release branch for Memory x.y.z.
+
+## Before merge
+
+- [ ] Changelog contains all the release notes
+```
