@@ -23,4 +23,7 @@ The following steps are executed when a release branch is deployed to a new addo
     * Select `Markdown` below the **Changelog** field
     * Paste the changelog entries
     * Select the supported WoW versions
+1. Click on the [**⚙️ Manage Project**] button and the on the **Description** tab
+    * Paste the full `README.md` content into the description field
+    * Save it
 1. Upload any new screenshots if there are new highlight features
