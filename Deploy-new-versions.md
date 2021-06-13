@@ -14,7 +14,8 @@ The following steps are executed when a release branch is deployed to a new addo
 1. Download the _Source code (zip)_ to any folder (or even to your Desktop)
 1. Extract its contents
     * You may have a folder called `memory-x.y.z` where `x.y.z` is the current version
-1. Rename this folder to `Memory`and zip it again to `memory-x.y.z.zip`
+1. Remove the `.github` folder
+1. Rename this folder to `Memory` and zip it again to `memory-x.y.z.zip`
     * You may have the following structure: `memory-x.y.z.zip` > 📁 Memory > addon files
 1. Open the [CurseForge addon page](https://www.curseforge.com/wow/addons/memory/files) and click on the [**⬆️ File**] button
     * Select the `.zip` file
